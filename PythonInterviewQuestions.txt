@@ -1,0 +1,80 @@
+Python:
+1)Enumerator
+2)Generators
+3)Comprehensions in Python
+	1) Dictionary comprehension
+	2) Generator comprehension
+	3) List Comprehension
+4) Count a word from large file upto 100 GB.
+5) Multithreading and Multiprocessing in Python.
+	1) Global interpretor lock
+6) Inheritance, Polymorphism, Abstraction and Encapsulation examples
+	1) Abstract Classes in Python
+	2) Why use Abstract Base Classes
+	3) How Abstract Base classes work
+	4) Concrete Methods in Abstract Base Classes
+	5) Abstract Properties
+	6) Abstract Class Instantiation
+7) Method overloading, method overriding and Composition in python
+8) why we use class methods, example scenario
+9) how to call methods in different classes in multiple inheritance(mro())
+10) How will you implement your own iterator()
+12) How can you connect to database in python
+13) what is global, local and non local variables in python
+14) How will you find the character repetition in python 
+15) What is the use of 'with' keyword
+16) File operations
+17) shallow and deep copy
+
+18) Diff b/w list and tuple
+19) Where can we use tuple
+20) How will you generate random numbers
+21) How will you generate random numbers in the range of numbers
+22) Python operator precedence
+23) lambda functions and how memory manage in lambda functions
+	24) Python memory management
+	Ans:
+		Python is a dynamic type of language that used the Heap data structure to store the memory.
+
+	25) Is tenrary operator present in python?
+
+26) Python basic data types
+27) Why tuple is faster than list
+28) write decorator to get the execution time of an method
+29) How to get address of a object in Python? Ans: id(object_name)
+30) How to  get an object by its memory address?
+	Ans:
+		>>> import _ctypes
+		>>> print(_ctypes.PyObj_FromPtr(4319088080))
+		2077
+31) How does Python collect garbage (useless objects)?
+	Ans:
+		Python uses a method called reference counting to decide when an object needs to be collected in the memory.
+		Simply put, Python calculates each object’s reference counts, when an object has no reference, it will be collected.
+	Refer example in https://medium.com/techtofreedom/memory-management-in-python-3-popular-interview-questions-bce4bc69b69a
+32) is operator use? Ans: We use the is operator to compare their memory address.
+33) How Does Python Optimise Memory Usages (Interning Mechanism)?
+	Ans:
+	In order to save time and memory costs, Python always pre-loads all the small integers in the range of [-5, 256].
+	When a new integer variable in this range is declared, Python just references the cached integer to it and won’t create any new object. 
+34) SOLID principles (OOPs)
+35) Name mangling in python
+36) Diff btw Generators and Iterator
+
+
+Django:
+
+1) Signal in Python Django
+2) How to store error logs coming from 100's of api simultaneously.
+3) Sytnax to create models and foreign key relation.
+4) Function views.
+5) Django request and response cycle along with middleware.
+6) what is main functionality of __init__.py when we created any project.
+7) How many types of serializers are there.
+8) What is the advantage of serializers compare with djagno json.
+9) How Django mapped or know if we create new table and create.
+10) How to write join, inner join, etc.., in Django.
+11) Select related, prefetch_related, Prefetch.
+12) Indexing using Django orm.
+
+

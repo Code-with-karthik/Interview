@@ -1,0 +1,13 @@
+Question: 2
+
+Query1:
+
+select B.x, B.y from B where B.x IN (select A.x from A);
+
+Query 2:
+
+select A.x, B.Z from A left join B on A.x=B.x  order by x;
+
+Query 3:
+
+select s.* from ((select A.x,case when A.x=B.x then 'not match' else 'match' end as w from A left join B on A.x=B.x) union (select B.x,case when A.x=B.x then 'not match' else 'match' end as w from A right join B on A.x=B.x))s order by s.x;

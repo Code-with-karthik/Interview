@@ -1,0 +1,37 @@
+DS - stack logic in python
+
+rnage and xrange
+pickling and unpickling
+monkeypatching
+
+div - align three divs horizontally
+flex
+float
+
+Django 1.6
+
+create a Model 
+
+from django.model imp0rt model
+
+
+class User(model.Model):
+    id = model.Integer()
+    first_name = model.CharField()
+    last_name = model.CharField()
+
+
+python manage.py makemigrations
+python manage.py migrate
+
+MySQL
+Different type of engines
+Joind in Mysql
+
+Why two methods POST and PUT
+
+ POST is mainly used to create new resources, with the server providing the new URL. PUT is typically used to update existing resources, or to create new resources at a specified, known URL
+ Resource: POST adds a child resource, while PUT modifies a single resource.
+Idempotence: Both POST and PUT are considered idempotent, meaning that sending a request multiple times creates multiple URLs on the server.
+Caching: PUT can be cached.
+Processing: POST operations may perform any type of processing, while PUT operations may only operate on the resource identified by the URL provided.

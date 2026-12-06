@@ -1,0 +1,68 @@
+<html>
+<style>
+.label_info {
+color: black;
+}
+.star {
+color: red;
+}
+.info {
+width: 50%;
+padding: 10px 12px;
+border: 2px solid red;
+}
+</style>
+
+	<body style="background-color: snow">
+		<div style="width:100%; height: 50px; border: 2px solid thistle; text-align: center; padding-top: 10px; border-radius: 25px; background-color: cornsilk;
+font-size: 35px; font-weight: bolder;">
+			Welcome to demo page
+		</div>
+		<div style="padding-top: 20px">
+			Please fill out the information below and one of our representatives will contact you shortly.
+ 		</div>
+			<p class="label_info"> First Name<span class="star">*</span> </p>
+			<input type="text" name="fname" class="info"></input>
+			<p class="label_info"> Last Name<span class="star">*</span> </p>
+			<input type="text" name="lname" class="info"></input>
+			<p class="label_info"> Company Name<span class="star">*</span> </p>
+			<input type="text" name="cname" class="info"></input>
+			<p class="label_info"> Email<span class="star">*</span> </p>
+			<input type="text" name="email" class="info" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"></input>
+			<p class="label_info"> Phone<span class="star">*</span> </p>
+			<input type="text" name="phone" class="info" pattern="[789][0-9]{9}"></input>
+			<div style="width:100%; height:50px; border:2px solid transperant; text-align:center; padding-top:30px; border-radius:25px; font-size:35px; font-weight:bolder;">
+			<button name="sendmail" type="button" onclick="send_mail()" style="width: 10%; height: 45px; background-color: #ff0000a6; border-radius: 10px; font-size: 15px; font-weight: bold;cursor: pointer;">
+				Submit
+			</button>
+			</div>	
+			<div id='msg' style="width:100%; height:50px; color: red;text-align:center; padding-top:50px; font-size:35px; font-weight:bolder;"></div>
+		</div>
+	</body>
+
+<script>
+	function send_mail() {
+		var fname =  document.getElementsByName("fname")[0].value;
+                var lname =  document.getElementsByName("lname")[0].value;
+		var cname =  document.getElementsByName("cname")[0].value;
+		var email =  document.getElementsByName("email")[0].value;
+		var phone =  document.getElementsByName("phone")[0].value;
+		
+		document.getElementById("msg").innerHTML = "Please wait.....";
+		var xmlHttp = new XMLHttpRequest();
+		xmlHttp.onreadystatechange = function() {
+			if(xmlHttp.readyState == 4 && xmlHttp.status == 200) {
+				document.getElementsByName("fname")[0].value = "";
+                		document.getElementsByName("lname")[0].value = "";
+				document.getElementsByName("cname")[0].value = "";
+				document.getElementsByName("email")[0].value = "";
+				document.getElementsByName("phone")[0].value = "";
+				document.getElementById("msg").innerHTML = xmlHttp.responseText;
+			}
+		}
+		xmlHttp.open("GET", "/demo/send_mail?fname="+fname+"&lname="+lname+"&cname="+cname+"&email="+email+"&phone="+phone, true);
+		xmlHttp.send();
+	}
+</script>
+</html>
+
